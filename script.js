@@ -8,9 +8,13 @@ function calcAge(birthYear) {
     console.log(output);
 
     if (birthYear >= 1981 && birthYear <= 1996) {
+      var millenial = true;
       const str = `Oh, and you are a millenial, ${firstName}`;
       console.log(str);
     }
+    // This console log is not available here
+    // console.log(str);
+    console.log(millenial);
   }
 
   printAge();
