@@ -4,7 +4,7 @@ function calcAge(birthYear) {
   const age = 2026 - birthYear;
 
   function printAge() {
-    const output = `${firstName} are ${age}, born in ${birthYear}`;
+    let output = `${firstName} are ${age}, born in ${birthYear}`;
     console.log(output);
 
     if (birthYear >= 1981 && birthYear <= 1996) {
@@ -16,12 +16,15 @@ function calcAge(birthYear) {
       function add(a, b) {
         return a + b;
       }
+
+      output = 'NEW OUTPUT!';
     }
     // This console log is not available here
     // console.log(str);
 
     console.log(millenial);
     // console.log(add(2, 3));
+    console.log(output);
   }
 
   printAge();
