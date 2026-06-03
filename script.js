@@ -9,15 +9,17 @@ function calcAge(birthYear) {
 
     if (birthYear >= 1981 && birthYear <= 1996) {
       var millenial = true;
+      // Creaing NEW variable with same name as outer scope's variable
       const firstName = 'Steven';
+      // Reassigning outer scope's variable
+      output = 'NEW OUTPUT!';
+
       const str = `Oh, and you are a millenial, ${firstName}`;
       console.log(str);
 
       function add(a, b) {
         return a + b;
       }
-
-      output = 'NEW OUTPUT!';
     }
     // This console log is not available here
     // console.log(str);
