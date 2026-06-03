@@ -4,7 +4,7 @@ function calcAge(birthYear) {
   const age = 2026 - birthYear;
 
   function printAge() {
-    const output = `You are ${age}, born in ${birthYear}`;
+    const output = `${firstName} are ${age}, born in ${birthYear}`;
     console.log(output);
   }
 
@@ -14,3 +14,6 @@ function calcAge(birthYear) {
 
 const firstName = 'David';
 calcAge(1983);
+// age and printAge() are not available here because it is in a child's scope
+// console.log(age);
+// printAge();
